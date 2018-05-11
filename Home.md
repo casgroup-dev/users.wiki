@@ -6,5 +6,6 @@ Esta es una wiki orientada a los desarrolladores del sistema y se incluirán art
 * Instalación local (En redacción...)
 * Arquitectura lógica (En redacción...)
 * Modelo de datos (En redacción...)
+* Endpoints (En redacción...)
 * Uso de API con RESTClient (En redacción...)
 
