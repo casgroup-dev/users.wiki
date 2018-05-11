@@ -6,6 +6,6 @@ Esta es una wiki orientada a los desarrolladores del sistema y se incluirán art
 * Instalación local (En redacción...)
 * Arquitectura lógica (En redacción...)
 * Modelo de datos (En redacción...)
-* Endpoints (En redacción...)
+* [Endpoints](https://github.com/casgroup-dev/users/wiki/Endpoints) (Última modificación: 11/05/2018)
 * Uso de API con RESTClient (En redacción...)
 
