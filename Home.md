@@ -1,0 +1,10 @@
+### Bienvenido a la wiki del backend del sistema de licitaciones de CASGroup 
+
+Esta es una wiki orientada a los desarrolladores del sistema y se incluirán artículos sobre arquitectura del sistema, endpoints de la API, entre otros. Es importante que mantengamos esta wiki actualizada como una forma de mantener un registro de la características implementadas y su uso.
+
+**Temas:**
+* Instalación local (En redacción...)
+* Arquitectura lógica (En redacción...)
+* Modelo de datos (En redacción...)
+* Uso de API con RESTClient (En redacción...)
+
