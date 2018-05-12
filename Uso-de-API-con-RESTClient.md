@@ -99,8 +99,8 @@ Una vez hecho lo anterior envía tu solicitud. Si todo está correcto recibirás
   "fantasyName": "CAS Group",
   "rut": 766079849,
   "industries": [],
-  "legalRepresentative": "Cristian Saavedra Urbina",
-  "legalRepEmail": "csaavedra@casgroup.cl",
+  "legalRepresentative": "Pepito de los Palotes",
+  "legalRepEmail": "pepitopalotes@casgroup.cl",
   "users": []
 }]
 ```
