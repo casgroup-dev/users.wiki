@@ -69,8 +69,41 @@ Al hacer click en SEND obtendrás una respuesta como la siguiente:
 
 En esta ocasión veremos como entregar datos a través del BODY http y modificar el HEADER:
 
-Le entregaremos nuestras credenciales de usuario en formato json e elegiremos POST como método. Debes reemplazar el campo `"password"` por la que tú hayas usado:
+Le entregaremos nuestras credenciales de usuario en formato json y elegiremos POST como método. Debes reemplazar el campo `"password"` por la que tú hayas usado:
 ![apiUsage03.png](https://github.com/casgroup-dev/wikiResources/blob/master/users/apiUsage/apiUsage03.png)
+
+Adicionalmente configuraremos un header personalizado. Clic en Headers > Custom Headers. En el campo `name` ingresar `Content-Type` y en el campo `Atribute Value` ingresar `application/json`. Guardar los cambios con Okay y enviar nuestro POST. Obtendrás un token como el siguiente en el cuadro de response:
+
+```json
+{"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InNwdWphQG1haWwuY29tIiwicm9sZSI6ImFkbWluIiwiY29tcGFueSI6eyJpbmR1c3RyaWVzIjpbXSwidXNlcnMiOltdLCJfaWQiOiI1YWY1ZjMxMmFjZGEyMDE1MWMxMjQzNDAiLCJidXNpbmVzc05hbWUiOiJDQVMgY29tcGHDscOtYSBkZSBhc2Vzb3LDrWFzIHkgc2VydmljaW9zIFNQQSIsImZhbnRhc3lOYW1lIjoiQ0FTIEdyb3VwIiwicnV0Ijo3NjYwNzk4NDksImxlZ2FsUmVwcmVzZW50YXRpdmUiOiJDcmlzdGlhbiBTYWF2ZWRyYSBVcmJpbmEiLCJsZWdhbFJlcEVtYWlsIjoiY3NhYXZlZHJhQGNhc2dyb3VwLmNsIiwiX192IjowfSwiaWF0IjoxNTI2MDY4NzQ1fQ.096nVCZWuS0KqAdo_qBXriCnSP6TpfCHfn57i9FlgRU"}
+```
+
+Almacena el token pues es necesario para la siguiente parte.
+
+**3. Endpoints con autorización: uso del token**
+
+Ahora que tenemos un token podremos acceder a información que requiera autorización. La información a la que puedas acceder estará limitada de acuerdo al rol del usuario con el que te logueaste.
+
+En este ejemplo obtendremos la lista de todos los proveedores en el sistema. Usaremos GET como método. Elimina el header que usamos en la parte anterior y limpia el body. Finalmente, ingresa al endpoint correspondiente insertando tu token luego de `?token=` reemplazando `<tu-token>`:
+
+```console
+http://localhost:3000/api/companies?token=<tu-token>
+```
+
+Una vez hecho lo anterior envía tu solicitud. Si todo está correcto recibirás de respuesta un json como este:
+
+```
+[{
+  "id": "5af5f312acda20151c124340",
+  "businessName": "CAS compañía de asesorías y servicios SPA",
+  "fantasyName": "CAS Group",
+  "rut": 766079849,
+  "industries": [],
+  "legalRepresentative": "Cristian Saavedra Urbina",
+  "legalRepEmail": "csaavedra@casgroup.cl",
+  "users": []
+}]
+```
 
 
 
